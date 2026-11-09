@@ -1,144 +1,251 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Khidr AI | برومبتات أنيميشن مجانية للمبتدئين</title>
-  <meta name="description" content="ابدأ الأنيميشن بالذكاء الاصطناعي مع محمد خضر. حمّل برومبتات جاهزة لتحريك الصور والمنتجات والشخصيات وقائمة مراجعة للريلز، مجانًا.">
-  <link rel="canonical" href="https://mohamedkhdreibrahim-droid.github.io/">
-  <link rel="icon" href="app-icon.png">
-  <meta property="og:title" content="Khidr AI | أنيميشن بالذكاء الاصطناعي">
-  <meta property="og:description" content="برومبتات أنيميشن جاهزة وملفات مجانية لصنّاع الفيديو المبتدئين.">
-  <meta property="og:image" content="https://mohamedkhdreibrahim-droid.github.io/app-icon.png">
-  <meta name="theme-color" content="#161219">
-  <style>
-    :root{color-scheme:dark;--ink:#fff1e4;--muted:#d7c8c7;--base:#161219;--panel:#221b24;--accent:#ffd39b;--line:#503f45;--link:#ffd39b}
-    *{box-sizing:border-box}
-    [hidden]{display:none!important}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#47262d 0,transparent 45rem),var(--base);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
-    a{color:var(--link)}
-    a:focus-visible,button:focus-visible{outline:3px solid #ff9f7d;outline-offset:4px}
-    .shell{width:min(100% - 2rem,70rem);margin-inline:auto}
-    .skip{position:absolute;inset-inline-start:1rem;top:-10rem;padding:.5rem 1rem;background:var(--base)}
-    .skip:focus{top:1rem;z-index:2}
-    header{padding:1.2rem 0;border-bottom:1px solid var(--line)}
-    nav,.actions,.brand,.card-head,.social,.footer{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
-    nav,.footer,.card-head{justify-content:space-between}
-    .brand{font-weight:800;text-decoration:none;color:var(--ink)}
-    .brand img{width:44px;height:44px;border-radius:12px;border:1px solid var(--line)}
-    .nav-link{font-weight:700;text-decoration:none}
-    .hero{padding:clamp(2.5rem,8vw,6rem) 0;display:grid;grid-template-columns:1.22fr .78fr;gap:clamp(1rem,4vw,3rem);align-items:center}
-    .eyebrow{display:block;color:var(--accent);font-size:.9rem;font-weight:800}
-    h1,h2,h3,p{margin:0}
-    h1{font-size:clamp(2.35rem,6.5vw,5.25rem);line-height:1.15;letter-spacing:-.055em;margin:.55rem 0 1rem}
-    h2{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.25}
-    h3{font-size:1.15rem}
-    .lede,.sub,.card p,.footer{color:var(--muted)}
-    .lede{font-size:clamp(1rem,2.7vw,1.26rem);max-width:40ch}
-    .actions{margin-top:1.5rem}
-    .button,button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-weight:750;text-decoration:none;cursor:pointer}
-    .button:hover,button:hover{border-color:var(--accent)}
-    .primary{background:var(--accent);color:#251710;border-color:var(--accent)}
-    .panel,.card{background:linear-gradient(150deg,#2f212a,var(--panel));border:1px solid var(--line);border-radius:22px}
-    .panel{padding:clamp(1.1rem,3vw,2rem);box-shadow:0 18px 60px #08050b66}
-    .steps{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
-    .steps li{display:flex;align-items:center;gap:.7rem}
-    .steps span{color:var(--accent);font-weight:800;font-variant-numeric:tabular-nums}
-    .resources,.follow{padding:0 0 3.4rem}
-    .sub{margin-top:.5rem}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem;margin-top:1.1rem}
-    .card{padding:1.1rem;min-width:0}
-    .card p{margin-top:.45rem}
-    pre{margin:1rem 0 0;white-space:pre-wrap;overflow-wrap:anywhere;min-height:10rem;padding:.8rem;border-radius:11px;background:#151218;color:#f5e4d9;font: .89rem/1.55 ui-monospace,Consolas,monospace}
-    .downloads{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
-    .social{margin-top:1rem}
-    .footer{border-top:1px solid var(--line);padding:1rem 0 1.5rem;font-size:.88rem}
-    @media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.hero{padding-top:2.1rem}.panel{max-width:34rem}pre{min-height:0}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wideband-sdr - Listen To Live Radio From Your Browser</title>
+<meta name="description" content="wideband-sdr is a Dockerised web SDR for RTL-SDR dongles. View live spectrum and waterfall displays, listen to AM, FM and SSB audio, and let an Ollama-powered AI tune, scan and optimise signals for you from any browser.">
+<meta name="keywords" content="wideband-sdr, web SDR, RTL-SDR, rtl_tcp, software defined radio, spectrum waterfall, AM FM SSB, Ollama AI, Docker, Windows SDR software, browser radio receiver">
+<meta name="robots" content="index, follow">
+<meta name="author" content="wideband-sdr">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://github.com/Mariohungry6009/wideband-sdr">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="wideband-sdr">
+<meta property="og:title" content="wideband-sdr - Listen To Live Radio From Your Browser">
+<meta property="og:description" content="A Dockerised web SDR for RTL-SDR dongles with live spectrum, waterfall, AM/FM/SSB audio and an Ollama-powered AI that tunes, scans and optimises signals from your browser.">
+<meta property="og:url" content="https://github.com/Mariohungry6009/wideband-sdr">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="wideband-sdr - Listen To Live Radio From Your Browser">
+<meta name="twitter:description" content="Turn an RTL-SDR dongle into a browser-based radio receiver with live spectrum, waterfall, audio and an AI tuning assistant.">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2933;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+  }
+  .wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 22px 64px;
+  }
+  .hero {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 34px 28px;
+    margin-bottom: 34px;
+    box-shadow: 0 8px 26px rgba(24, 39, 75, 0.09);
+    border: 1px solid #e6eaf3;
+  }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.28;
+    letter-spacing: -0.4px;
+    margin: 0 0 14px;
+    color: #1b2440;
+  }
+  h2 {
+    font-size: 1.32rem;
+    line-height: 1.35;
+    margin: 40px 0 12px;
+    color: #232a55;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e3e8f5;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 24px 0 6px;
+    color: #2b3563;
+  }
+  p { margin: 0 0 15px; }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 9px; }
+  a { color: #4338ca; }
+  .btn {
+    display: inline-block;
+    margin: 6px 0 10px;
+    padding: 17px 34px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 45%, #ec4899 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.08rem;
+    text-decoration: none;
+    box-shadow: 0 10px 22px rgba(94, 60, 230, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(94, 60, 230, 0.4);
+  }
+  .note {
+    font-size: 0.94rem;
+    color: #56607a;
+    margin: 0 0 4px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e6eaf3;
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 18px 0;
+    box-shadow: 0 4px 14px rgba(24, 39, 75, 0.06);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+    background: #4f46e5;
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin: 0 6px 6px 0;
+  }
+  code {
+    background: #eef1f9;
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-size: 0.92em;
+    font-family: Consolas, Menlo, monospace;
+  }
+  footer {
+    margin-top: 44px;
+    font-size: 0.9rem;
+    color: #5b6479;
+    border-top: 1px solid #e3e8f5;
+    padding-top: 18px;
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .wrap { padding: 20px 15px 44px; }
+    .hero { padding: 24px 18px; border-radius: 14px; }
+    h1 { font-size: 1.55rem; }
+    h2 { font-size: 1.18rem; }
+    .btn { display: block; text-align: center; padding: 16px 18px; font-size: 1rem; }
+  }
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">روح للمحتوى</a>
-  <header><nav class="shell" aria-label="التنقل الرئيسي">
-    <a class="brand" href="./"><img src="app-icon.png" alt="" width="44" height="44"><span dir="ltr">Khidr AI</span></a>
-    <a class="nav-link" href="#prompts">البرومبتات المجانية</a>
-  </nav></header>
-  <main id="main" class="shell">
-    <section class="hero" aria-labelledby="title">
-      <div>
-        <span class="eyebrow">محمد خضر · أنيميشن وذكاء اصطناعي</span>
-        <h1 id="title">من صورة ثابتة<br>للقطة بتتحرّك.</h1>
-        <p class="lede">لو دي أول مرة تعمل أنيميشن بالذكاء الاصطناعي، اختار قالب، عدّل تفاصيله، وجرّب لقطة واحدة.</p>
-        <div class="actions">
-          <a class="button primary" href="#prompts">خُد البرومبتات المجانية</a>
-          <a class="button" href="#follow">تابع الشروحات</a>
-        </div>
-      </div>
-      <aside class="panel" aria-label="طريقة البداية">
-        <span class="eyebrow">أول تجربة في ٣ خطوات</span>
-        <ol class="steps">
-          <li><span>٠١</span> ابدأ بصورة واضحة لعنصر واحد.</li>
-          <li><span>٠٢</span> حدّد الحركة، سرعتها، وآخر كادر.</li>
-          <li><span>٠٣</span> اعمل تجربة قصيرة وغيّر تفصيلة واحدة كل مرة.</li>
-        </ol>
-      </aside>
-    </section>
-    <section id="prompts" class="resources" aria-labelledby="resources-title">
-      <h2 id="resources-title">برومبتات جاهزة للأنيميشن</h2>
-      <p class="sub">٣ أمثلة بالإنجليزي مع شرح بالمصري. بدّل اللي بين الأقواس حسب صورتك.</p>
-      <div class="grid">
-        <article class="card">
-          <div class="card-head"><h3>١. إعلان منتج</h3><button type="button" data-copy="product" hidden>انسخ البرومبت</button></div>
-          <p>خلّي المنتج يتحرك، واقفل على اسمه.</p>
-          <pre id="product" dir="ltr" lang="en">Animate the provided [product] image. The product rises from the bottom and makes one slow quarter turn. Keep the shape and label consistent. End on the front-facing label, held still for one second. Fixed camera, vertical 9:16, 5 seconds.</pre>
-        </article>
-        <article class="card">
-          <div class="card-head"><h3>٢. تحريك شخصية</h3><button type="button" data-copy="character" hidden>انسخ البرومبت</button></div>
-          <p>حركة بسيطة وشخصية تفضل بنفس الملامح.</p>
-          <pre id="character" dir="ltr" lang="en">Animate the illustrated [character]. The character looks up, blinks once, and smiles gently. Preserve the face, clothes and colors. Keep the background and camera still. End on the smile. Vertical 9:16, 5 seconds.</pre>
-        </article>
-        <article class="card">
-          <div class="card-head"><h3>٣. عمق في صورة</h3><button type="button" data-copy="scene" hidden>انسخ البرومبت</button></div>
-          <p>اختبر حركة كاميرا هادية على مشهد ثابت.</p>
-          <pre id="scene" dir="ltr" lang="en">Create a slow camera push-in on the provided [scene]. The foreground moves slightly faster than the background. Preserve the composition and lighting. No new objects or cuts. End on [focal point]. Vertical 9:16, 5 seconds.</pre>
-        </article>
-      </div>
-      <div class="downloads">
-        <a class="button primary" href="animation-prompts.txt" download>نزّل حزمة البرومبتات</a>
-        <a class="button" href="animation-checklist.txt" download>نزّل قائمة المراجعة</a>
-      </div>
-      <p class="sub" id="copy-status" role="status"></p>
-    </section>
-    <section id="follow" class="follow" aria-labelledby="follow-title">
-      <h2 id="follow-title">تابع التجارب والشروحات</h2>
-      <div class="social">
-        <a class="button" href="https://www.youtube.com/@mohamedibrahimkhdre">YouTube</a>
-        <a class="button" href="https://www.tiktok.com/@khidr_ai">TikTok</a>
-        <a class="button" href="https://www.instagram.com/mohamed__khidr/">Instagram</a>
-        <a class="button" href="https://www.facebook.com/khidrai.eg">Facebook</a>
-      </div>
-    </section>
-  </main>
-  <footer class="shell footer">
-    <span>Khidr AI · محمد خضر</span>
-    <span><a href="privacy.html">الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a></span>
+<div class="wrap">
+
+  <div class="hero">
+    <h1>📡 wideband-sdr - Listen To Live Radio In Your Browser</h1>
+    <p>wideband-sdr turns a small USB radio receiver into a complete listening station that opens in your web browser. You get a live picture of the radio spectrum, a colourful waterfall display, clean AM, FM and SSB audio, and an AI helper that finds and tunes stations for you.</p>
+    <p><a class="btn" href="https://github.com/Mariohungry6009/wideband-sdr/releases">Get wideband-sdr</a></p>
+    <p class="note">Visit this link to download the application.</p>
+    <p>
+      <span class="tag">Live spectrum</span>
+      <span class="tag">Waterfall view</span>
+      <span class="tag">AM / FM / SSB</span>
+      <span class="tag">AI tuning</span>
+      <span class="tag">Runs in Docker</span>
+    </p>
+  </div>
+
+  <h2>📻 What Is wideband-sdr?</h2>
+  <p>wideband-sdr is a web-based software defined radio (SDR) program. That sounds technical, but the idea is simple: a small and inexpensive USB stick called an RTL-SDR dongle picks up radio signals from the air, and wideband-sdr turns those signals into something you can see and hear on your computer screen.</p>
+  <p>Instead of a physical radio with knobs and dials, everything appears in your browser. You see a graph showing where signals are active, a scrolling waterfall that shows activity over time, and a set of audio controls for listening. You can sit on the sofa with a laptop, or let someone else on your home network open the same page and listen along.</p>
+  <p>The program runs inside Docker, which is a way of packaging software so it starts the same way on every computer. You do not need to install a long list of components or edit configuration files by hand. You start it, open a browser tab, and you are on the air.</p>
+
+  <h2>✨ What You Can Do With It</h2>
+  <div class="card">
+    <h3>See the whole band at once</h3>
+    <p>The live spectrum view shows signal strength across a range of frequencies. Strong stations appear as tall peaks, so you can spot activity instantly instead of slowly turning a dial and guessing.</p>
+  </div>
+  <div class="card">
+    <h3>Follow activity with the waterfall</h3>
+    <p>The waterfall display scrolls downward and paints each moment in colour. Short bursts, repeating beacons and intermittent transmissions all become obvious patterns, which makes hunting for new signals far easier.</p>
+  </div>
+  <div class="card">
+    <h3>Listen in the right mode</h3>
+    <p>Choose AM for chat and broadcast stations, FM for wide music broadcasts, or SSB for amateur radio and long-distance voice contacts. Switching modes takes one click, and audio levels are adjustable from the same panel.</p>
+  </div>
+  <div class="card">
+    <h3>Let the AI assistant do the searching</h3>
+    <p>An AI assistant powered by Ollama understands plain requests. Ask it to scan a range, tune to a station, or suggest settings that reduce noise, and it carries out the work and explains what it changed.</p>
+  </div>
+  <div class="card">
+    <h3>Use it from any device on your network</h3>
+    <p>Because the interface is a web page, a phone, tablet or second computer on the same network can open it. No extra software is needed on those devices.</p>
+  </div>
+
+  <h2>🚀 Getting Started on Windows</h2>
+  <p>Everything you need is on the releases page. Follow these steps in order and you will be listening within a few minutes.</p>
+  <ol>
+    <li><strong>Open the releases page.</strong> Go to <a href="https://github.com/Mariohungry6009/wideband-sdr/releases">https://github.com/Mariohungry6009/wideband-sdr/releases</a>. Visit this link to download the application. The newest release appears at the top of the page.</li>
+    <li><strong>Save the files to your computer.</strong> Choose a folder you can find again easily, such as your Downloads folder. Avoid running anything directly from inside a compressed archive viewer, because some files need to sit next to each other.</li>
+    <li><strong>Plug in your RTL-SDR dongle.</strong> Connect the dongle to a free USB port, ideally directly on the computer rather than through a hub, and attach your antenna to the dongle's connector. A window or an upstairs room usually gives better reception than a basement.</li>
+    <li><strong>Install Docker Desktop if it is not already there.</strong> wideband-sdr runs inside Docker, so a one-time Docker Desktop installation is required. Download it from Docker's official website and run the installer, accepting the default options. When it asks you to restart, let it restart.</li>
+    <li><strong>Start Docker Desktop.</strong> Look for the whale icon in the notification area of the taskbar. Wait until it reports that it is running. This can take a minute the first time.</li>
+    <li><strong>Launch wideband-sdr.</strong> Open the folder where you saved the release files and follow the included start instructions. If a start file is provided, double-click it. A dark window will appear and begin printing messages — this is normal and means the program is working.</li>
+    <li><strong>Open your browser.</strong> Type the local address shown in that dark window into your browser's address bar and press Enter. The wideband-sdr interface should appear with a spectrum display and waterfall.</li>
+  </ol>
+  <p>If you prefer to keep the download page handy, here it is again: <a href="https://github.com/Mariohungry6009/wideband-sdr/releases">visit this link to download the application</a>.</p>
+
+  <h2>🎛️ Your First Five Minutes</h2>
+  <ul>
+    <li><strong>Pick a starting frequency.</strong> Broadcast FM stations are the easiest first target because they are strong and plentiful, so almost any piece of wire as an antenna will pick them up.</li>
+    <li><strong>Watch the waterfall.</strong> Wide bright bands are usually strong FM broadcasters. Narrow vertical lines are often voice transmissions worth exploring.</li>
+    <li><strong>Click on a peak.</strong> Clicking a signal in the spectrum generally moves the tuning marker to it. Fine-tune until the audio sounds clear.</li>
+    <li><strong>Adjust the mode.</strong> If voices sound scrambled or squeaky, you are probably on a single sideband signal. Switch to SSB and try the upper and lower options in turn.</li>
+    <li><strong>Lower the gain if things sound harsh.</strong> Too much amplification makes strong stations distort. Reducing gain slightly often makes weak signals clearer.</li>
+    <li><strong>Give the antenna some height.</strong> Moving an antenna one metre higher or closer to a window frequently improves reception more than any software setting.</li>
+  </ul>
+
+  <h2>🤖 Meet the Built-In AI Assistant</h2>
+  <p>The assistant is powered by Ollama, which runs a language model locally on your own computer. Your questions and radio data stay with you rather than travelling to an outside service.</p>
+  <p>You can type requests in ordinary language, for example:</p>
+  <ul>
+    <li>Scan between two frequencies and tell me which signals look strongest.</li>
+    <li>Tune to the cleanest FM station you can find and set the audio for speech.</li>
+    <li>Suggest settings that would reduce the background hiss on this channel.</li>
+    <li>Explain what the pattern in the waterfall in front of me probably is.</li>
+  </ul>
+  <p>The assistant answers in plain sentences, changes the tuning and settings for you when asked, and describes what it did so you can learn the controls as you go. If the AI features are not responding, the rest of the receiver still works normally.</p>
+
+  <h2>🖥️ What You Need Before You Start</h2>
+  <ul>
+    <li>A Windows 10 or Windows 11 computer with a 64-bit processor.</li>
+    <li>At least 8 GB of memory, with 16 GB recommended if you plan to use the AI assistant heavily.</li>
+    <li>Roughly 5 GB of free disk space for Docker images and the optional language model.</li>
+    <li>An RTL-SDR USB dongle with its driver installed, plus a basic antenna.</li>
+    <li>A modern browser such as Chrome, Edge or Firefox.</li>
+    <li>Docker Desktop for Windows, available free from Docker's website.</li>
+  </ul>
+
+  <h2>🧭 Tips for Clearer Reception</h2>
+  <p>Radio reception depends heavily on your surroundings, so a few small changes make a big difference.</p>
+  <ul>
+    <li>Keep the dongle away from laptops, monitors and phone chargers, which produce electrical noise that shows up as a fuzzy raised floor across the spectrum.</li>
+    <li>Use a USB extension cable so the dongle and antenna can sit away from the computer.</li>
+    <li>Try several positions for the antenna before deciding reception is poor.</li>
+    <li>Listen at different times of day. Many signals fade in and out with the sun rather than with your equipment.</li>
+    <li>Write down the frequencies that work well; a short personal list is more useful than any published guide.</li>
+  </ul>
+
+  <h2>🛠️ Troubleshooting Made Simple</h2>
+  <h3>The page will not open</h3>
+  <p>Check that the dark program window is still running and that Docker Desktop is started. If Docker is still booting, wait a minute and refresh the page.</p>
+  <h3>No signals appear anywhere</h3>
+  <p>Confirm the dongle is firmly connected and that the antenna is attached to the correct socket. Try a different USB port, and try a strong local FM broadcast frequency to test whether the receiver is working at all.</p>
+  <h3>Audio is choppy or stutters</h3>
+  <p>Close other demanding programs and browser tabs. Reducing the visible bandwidth in the display options also lightens the load considerably.</p>
+  <h3>The AI assistant does not answer</h3>
+  <p>The assistant needs its language model to be downloaded and running. Allow it time on the first request, since the model has to load before it can reply.</p>
+  <h3>Windows asks for permission</h3>
+  <p>Allow the request. Docker and the radio components need permission to open a network port and access the USB device.</p>
+
+  <footer>
+    wideband-sdr is distributed through its GitHub releases page. Downloads, version notes and file listings are all available at <a href="https://github.com/Mariohungry6009/wideband-sdr/releases">https://github.com/Mariohungry6009/wideband-sdr/releases</a>.
   </footer>
-  <script>
-    const status = document.querySelector('#copy-status');
-    if (navigator.clipboard?.writeText) {
-      for (const button of document.querySelectorAll('[data-copy]')) {
-        button.hidden = false;
-        button.addEventListener('click', async () => {
-          try {
-            await navigator.clipboard.writeText(document.getElementById(button.dataset.copy).textContent);
-            status.textContent = 'البرومبت اتنسخ.';
-          } catch {
-            status.textContent = 'اختار نص البرومبت وانسخه، أو نزّل الحزمة.';
-          }
-        });
-      }
-    }
-  </script>
+
+</div>
 </body>
 </html>
